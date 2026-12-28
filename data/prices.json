@@ -49,6 +49,11 @@
    "date": "2026-12-14",
    "price": 72.25,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 60.65,
+   "in_stock": true
   }
  ],
  "bottleofitaly|164942597|https://bottleofitaly.com/products/confezione-2-bottiglie-aoc-champagne-special-cuvee-bollinger": [
@@ -64,6 +69,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 141.8,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 141.8,
    "in_stock": false
   }
@@ -83,6 +93,11 @@
    "date": "2026-12-14",
    "price": 74.6,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 74.6,
+   "in_stock": false
   }
  ],
  "bottleofitaly|164942597|https://bottleofitaly.com/products/champagne-special-cuvee-astucciato-bollinger": [
@@ -98,6 +113,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 77.1,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 77.1,
    "in_stock": false
   }
@@ -117,6 +137,11 @@
    "date": "2026-12-14",
    "price": 41.2,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 41.2,
+   "in_stock": false
   }
  ],
  "bottleofitaly|164942597|https://bottleofitaly.com/products/champagne-special-cuvee-jeroboam-bollinger": [
@@ -132,6 +157,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 415.7,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 415.7,
    "in_stock": false
   }
@@ -151,6 +181,11 @@
    "date": "2026-12-14",
    "price": 595.7,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 595.7,
+   "in_stock": false
   }
  ],
  "bottleofitaly|164942597|https://bottleofitaly.com/products/champagne-special-cuvee-balthazar-bollinger": [
@@ -166,6 +201,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 793.3,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 793.3,
    "in_stock": false
   }
@@ -185,6 +225,11 @@
    "date": "2026-12-14",
    "price": 355.2,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 355.2,
+   "in_stock": false
   }
  ],
  "bottleofitaly|164942597|https://bottleofitaly.com/products/champagne-special-cuvee-mathusalem-bollinger": [
@@ -200,6 +245,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 930.2,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 930.2,
    "in_stock": false
   }
@@ -219,6 +269,11 @@
    "date": "2026-12-14",
    "price": 151.4,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 151.4,
+   "in_stock": false
   }
  ],
  "bottleofitaly|164942597|https://bottleofitaly.com/products/champagne-special-cuvee-magnum-astucciato-bollinger": [
@@ -234,6 +289,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 156.9,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 156.9,
    "in_stock": false
   }
@@ -260,6 +320,11 @@
    "date": "2026-12-14",
    "price": 15.5,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 15.5,
+   "in_stock": true
   }
  ],
  "vinissimus|145724220|https://www.vinissimus.com/es/vino/o-morto-tiro-al-blanco-castes-tintas/": [
@@ -275,6 +340,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 10.5,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 10.5,
    "in_stock": true
   }
@@ -294,6 +364,11 @@
    "date": "2026-12-14",
    "price": 699.8,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 612.3,
+   "in_stock": true
   }
  ],
  "coalla|1842722|https://coallagourmet.com/en/buscar?s=vega+sicilia+valbuena+reserva&order=product.position.asc": [
@@ -306,6 +381,11 @@
    "date": "2026-11-30",
    "price": 610,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 610,
+   "in_stock": true
   }
  ],
  "coalla|1842722|https://coallagourmet.com/en/todos-los-productos/14940-vega-sicilia-reserva-especial-venta-2024-8436014241962": [
@@ -316,6 +396,11 @@
   },
   {
    "date": "2026-11-30",
+   "price": 610,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 610,
    "in_stock": true
   }
@@ -379,6 +464,11 @@
    "date": "2026-12-14",
    "price": 28.85,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 28.85,
+   "in_stock": true
   }
  ],
  "vinissimus|15035720|https://www.vinissimus.com/es/vino/ferrer-bobet-seleccio-especial/": [
@@ -389,6 +479,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 78.75,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 78.75,
    "in_stock": true
   }
@@ -403,6 +498,11 @@
    "date": "2026-12-14",
    "price": 15.5,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 15.5,
+   "in_stock": true
   }
  ],
  "vinissimus|156322665|https://www.vinissimus.com/es/vino/o-morto-tiro-al-blanco-castes-tintas/": [
@@ -413,6 +513,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 10.5,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 10.5,
    "in_stock": true
   }
@@ -427,6 +532,11 @@
    "date": "2026-12-14",
    "price": 12.75,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 12.75,
+   "in_stock": true
   }
  ],
  "vinissimus|183063991|https://www.vinissimus.com/es/vino/la-nave-de-los-locos-tronada-d-estiu/": [
@@ -437,6 +547,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 18.2,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 18.2,
    "in_stock": true
   }
@@ -451,6 +566,11 @@
    "date": "2026-12-14",
    "price": 43.75,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 43.75,
+   "in_stock": true
   }
  ],
  "vinissimus|156880973|https://www.vinissimus.com/es/vino/berthet-bondet-cotes-du-jura-savagnier/": [
@@ -461,6 +581,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 41.25,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 41.25,
    "in_stock": true
   }
@@ -475,6 +600,11 @@
    "date": "2026-12-14",
    "price": 42.7,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 42.7,
+   "in_stock": true
   }
  ],
  "bottleofitaly|156880973|https://bottleofitaly.com/products/cotes-du-jura-tradition-berthet-bondet-1": [
@@ -485,6 +615,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 45.9,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 45.9,
    "in_stock": false
   }
@@ -506,6 +641,11 @@
    "date": "2026-12-14",
    "price": 19,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 19,
+   "in_stock": false
   }
  ],
  "vinissimus|172908053|https://www.vinissimus.com/es/cava/gatell-heritage/": [
@@ -516,6 +656,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 24.1,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 24.1,
    "in_stock": true
   }
@@ -530,6 +675,11 @@
    "date": "2026-12-14",
    "price": 21.55,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 21.55,
+   "in_stock": true
   }
  ],
  "bottleofitaly|87620278|https://bottleofitaly.com/products/champagne-l-atavique-nature-grand-cru-mouzon-leroux": [
@@ -542,6 +692,11 @@
    "date": "2026-12-14",
    "price": 51.93,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 57.7,
+   "in_stock": true
   }
  ],
  "bottleofitaly|87620278|https://bottleofitaly.com/products/champagne-l-atavique-nature-grand-cru-magnum-mouzon-leroux": [
@@ -552,6 +707,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 129.6,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 129.6,
    "in_stock": false
   }
@@ -580,6 +740,11 @@
    "date": "2026-12-14",
    "price": 49.3,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 49.3,
+   "in_stock": false
   }
  ],
  "bottleofitaly|156522067|https://bottleofitaly.com/products/brunello-di-montalcino-docg-jeroboam-podere-brizio": [
@@ -590,6 +755,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 208.6,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 208.6,
    "in_stock": false
   }
@@ -604,6 +774,11 @@
    "date": "2026-12-14",
    "price": 103.1,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 103.1,
+   "in_stock": false
   }
  ],
  "vinissimus|161500659|https://www.vinissimus.com/es/vino/sicus-xarel-lo/": [
@@ -614,6 +789,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 50.75,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 50.75,
    "in_stock": true
   }
@@ -628,6 +808,11 @@
    "date": "2026-12-14",
    "price": 25.45,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 25.45,
+   "in_stock": true
   }
  ],
  "coalla|162096997|https://coallagourmet.com/en/white-wine/14575-anima-mundi-cantallops-xarello-2024-8437013683111": [
@@ -635,11 +820,21 @@
    "date": "2026-11-30",
    "price": 21.5,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 21.5,
+   "in_stock": true
   }
  ],
  "coalla|162096997|https://coallagourmet.com/en/white-wine/15185-anima-mundi-cantallops-xarello-2025-8437013683111": [
   {
    "date": "2026-11-30",
+   "price": 21.5,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 21.5,
    "in_stock": true
   }
@@ -654,6 +849,11 @@
    "date": "2026-12-14",
    "price": 34.3,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 34.3,
+   "in_stock": false
   }
  ],
  "bottleofitaly|144473752|https://bottleofitaly.com/products/amarone-della-valpolicella-docg-magnum-cassa-legno-cecilia-beretta": [
@@ -664,6 +864,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 81.8,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 81.8,
    "in_stock": false
   }
@@ -678,6 +883,11 @@
    "date": "2026-12-14",
    "price": 22.05,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 22.05,
+   "in_stock": true
   }
  ],
  "bottleofitaly|163205268|https://bottleofitaly.com/products/auxey-duresses-blanc-monopole-clos-du-moulin-aux-moines": [
@@ -690,6 +900,11 @@
    "date": "2026-12-14",
    "price": 65.6,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 65.6,
+   "in_stock": false
   }
  ],
  "bottleofitaly|163205268|https://bottleofitaly.com/products/auxey-duresses-rouge-v-vignes-monopole-clos-du-moulin-aux-moines": [
@@ -700,6 +915,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 63.4,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 63.4,
    "in_stock": false
   }
@@ -720,6 +940,11 @@
   {
    "date": "2026-12-14",
    "price": 14.4,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 16,
    "in_stock": true
   }
  ],
@@ -743,6 +968,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 35.05,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 35.05,
    "in_stock": false
   }
@@ -771,6 +1001,11 @@
    "date": "2026-12-14",
    "price": 70,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 70,
+   "in_stock": true
   }
  ],
  "vinissimus|170800894|https://www.vinissimus.com/es/vino/regnard-chablis-grand-regnard/": [
@@ -781,6 +1016,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 27.65,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 27.65,
    "in_stock": true
   }
@@ -795,6 +1035,11 @@
    "date": "2026-12-14",
    "price": 80.65,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 80.65,
+   "in_stock": true
   }
  ],
  "vinissimus|170800894|https://www.vinissimus.com/es/vino/regnard-petit-chablis/": [
@@ -805,6 +1050,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 25.8,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 25.8,
    "in_stock": true
   }
@@ -819,6 +1069,11 @@
    "date": "2026-12-14",
    "price": 31.15,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 31.15,
+   "in_stock": true
   }
  ],
  "vinissimus|170800894|https://www.vinissimus.com/es/vino/regnard-chablis-1er-cru-vaillons/": [
@@ -829,6 +1084,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 68.4,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
    "price": 68.4,
    "in_stock": true
   }
@@ -843,6 +1103,11 @@
    "date": "2026-12-14",
    "price": 79.65,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 88.5,
+   "in_stock": true
   }
  ],
  "bottleofitaly|170800894|https://bottleofitaly.com/products/chablis-grand-regnard-collection-regnard": [
@@ -853,6 +1118,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 68.9,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 68.9,
    "in_stock": false
   }
@@ -867,6 +1137,11 @@
    "date": "2026-12-14",
    "price": 50.6,
    "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
+   "price": 50.6,
+   "in_stock": false
   }
  ],
  "bottleofitaly|170800894|https://bottleofitaly.com/products/chablis-grand-regnard-magnum-cassa-legno-regnard": [
@@ -877,6 +1152,11 @@
   },
   {
    "date": "2026-12-14",
+   "price": 101.8,
+   "in_stock": false
+  },
+  {
+   "date": "2026-12-28",
    "price": 101.8,
    "in_stock": false
   }
@@ -935,12 +1215,99 @@
    "date": "2026-12-14",
    "price": 22.1,
    "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 22.1,
+   "in_stock": true
   }
  ],
  "twil|170800894|https://www.twil.fr/france/bourgogne/chablis/chablis-grand-regnard-wine-70114.html#1791029": [
   {
    "date": "2026-12-14",
    "price": 35.7,
+   "in_stock": true
+  },
+  {
+   "date": "2026-12-28",
+   "price": 35.7,
+   "in_stock": true
+  }
+ ],
+ "tannico|164942597|https://www.tannico.it/products/champagne-brut-special-cuvee-007-limited-edition-bollinger-astuccio-143821?_pos=2&_sid=66ff07930&_ss=r": [
+  {
+   "date": "2026-12-28",
+   "price": 78,
+   "in_stock": true
+  }
+ ],
+ "tannico|164942597|https://www.tannico.it/products/champagne-brut-special-cuvee-bollinger-0-375l?_pos=3&_sid=66ff07930&_ss=r": [
+  {
+   "date": "2026-12-28",
+   "price": 36,
+   "in_stock": true
+  }
+ ],
+ "vinissimus|151666785|https://www.vinissimus.com/": [
+  {
+   "date": "2026-12-28",
+   "price": 299,
+   "in_stock": false
+  }
+ ],
+ "vinissimus|151666785|https://www.vinissimus.com/es/producto/coravin-1000-system/": [
+  {
+   "date": "2026-12-28",
+   "price": 299,
+   "in_stock": false
+  }
+ ],
+ "tannico|156522067|https://www.tannico.it/products/brunello-di-montalcino-docg-2020-podere-brizio?_pos=1&_sid=965345313&_ss=r": [
+  {
+   "date": "2026-12-28",
+   "price": 55,
+   "in_stock": true
+  }
+ ],
+ "tannico|156522067|https://www.tannico.it/products/rosso-di-montalcino-doc-2023-podere-brizio?_pos=6&_sid=965345313&_ss=r": [
+  {
+   "date": "2026-12-28",
+   "price": 23,
+   "in_stock": true
+  }
+ ],
+ "vinissimus|163314639|https://www.vinissimus.com/": [
+  {
+   "date": "2026-12-28",
+   "price": 35.05,
+   "in_stock": false
+  }
+ ],
+ "vinissimus|176767421|https://www.vinissimus.com/": [
+  {
+   "date": "2026-12-28",
+   "price": 71.15,
+   "in_stock": false
+  }
+ ],
+ "vinissimus|176767421|https://www.vinissimus.com/es/vino/telmo-rodriguez-pago-la-jara/": [
+  {
+   "date": "2026-12-28",
+   "price": 71.15,
+   "in_stock": false
+  }
+ ],
+ "tannico|170800894|https://www.tannico.it/products/chablis-grand-regnard-2025-regnard?_pos=1&_sid=d3292c4a6&_ss=r": [
+  {
+   "date": "2026-12-28",
+   "price": 46,
+   "in_stock": true
+  }
+ ],
+ "tannico|170800894|https://www.tannico.it/products/chablis-reserve-regnard-2023-regnard?_pos=4&_sid=d3292c4a6&_ss=r": [
+  {
+   "date": "2026-12-28",
+   "price": 33,
    "in_stock": true
   }
  ]
